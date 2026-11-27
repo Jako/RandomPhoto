@@ -1,0 +1,15 @@
+{
+  "fullname": "RandomPhoto",
+  "name": "randomphoto",
+  "description": "A fresh view with every login.",
+  "author": "Treehill Studio",
+  "private": true,
+  "version": "1.0.0",
+  "phpversion": "7.4",
+  "modxversion": "3.0.0-rc1",
+  "startYear": "2026",
+  "scripts": {
+    "build": "node build.js",
+    "build:bump": "node build.js bump"
+  }
+}

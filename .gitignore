@@ -1,0 +1,15 @@
+.idea/
+config.core.php
+
+icon/*.svg
+
+site/
+.cache/
+
+_packages/*/
+_packages/*.*
+!_packages/.gitignore
+!_packages/*.zip
+
+node_modules/
+core/components/*/vendor/

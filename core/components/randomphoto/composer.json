@@ -1,0 +1,20 @@
+{
+  "name": "treehillstudio/randomphoto",
+  "description": "A fresh view with every login.",
+  "version": "1.0.0",
+  "license": "GPL-2.0-or-later",
+  "config": {
+    "platform": {
+      "php": "7.4"
+    }
+  },
+  "require": {
+    "php": ">=7.4",
+    "ext-gd": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "TreehillStudio\\RandomPhoto\\": "src/"
+    }
+  }
+}

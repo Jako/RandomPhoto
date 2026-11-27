@@ -1,0 +1,57 @@
+name: RandomPhoto
+lowCaseName: randomphoto
+description: A fresh view with every login.
+author: Treehill Studio
+version: 1.0.0-pl
+
+systemSettings:
+  - key: mediasource
+    type: modx-combo-source
+    area: general
+    value: '1'
+  - key: folder
+    area: general
+    value: assets/images/randomphoto/
+  - key: width
+    type: numberfield
+    area: general
+    value: '1920'
+  - key: height
+    type: numberfield
+    area: general
+    value: '1080'
+  - key: crop_path
+    area: general
+    value: crop/
+  - key: min_width
+    type: numberfield
+    area: general
+    value: '0'
+  - key: min_height
+    type: numberfield
+    area: general
+    value: '0'
+  - key: message
+    area: general
+    value: ''
+  - key: interval
+    type: numberfield
+    area: general
+    value: '1440'
+
+plugins:
+  - name: RandomPhoto
+    description: Shows a random photo from a media source folder on the login screen, changing daily or in a configurable interval.
+    file: randomphoto.plugin.php
+    events:
+      - OnManagerLoginFormPrerender
+      - OnManagerLoginFormRender
+      - OnSiteRefresh
+
+build:
+  readme: core/components/randomphoto/docs/readme.md
+  license: core/components/randomphoto/docs/license.md
+  changelog: core/components/randomphoto/docs/changelog.md
+  requires:
+    php: '>=7.4'
+    modx: '>=3.0.0-rc1'
